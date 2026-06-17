@@ -1,0 +1,58 @@
+<ion-card>
+  <div class="card-horizontal">
+    <div class="texto-contenido">
+      <ion-card-header>
+        <ion-card-title>Círculo</ion-card-title>
+      </ion-card-header>
+
+      <ion-card-content>
+        <p class="descripcion-circulo">
+          El perímetro del círculo también se conoce como circunferencia. Para calcularlo se utiliza la fórmula:
+        </p>
+        <p class="formula-circulo">
+          2 × π × radio
+        </p>
+
+          <div class="imagen-contenedor">
+            <img src="assets/img/circulo.png" alt="Figura de un círculo" class="figura-img" />
+          </div>
+
+      </ion-card-content>
+    </div>
+  </div>
+</ion-card>
+
+<ion-item>
+  <ion-label position="stacked">Ingrese Radio (cm)</ion-label>
+  <ion-input
+    type="number"
+    [(ngModel)]="radio"
+    (ionFocus)="radio === 0 ? radio = null : radio">
+  </ion-input>
+</ion-item>
+
+<ion-text color="primary" *ngIf="mostrarResultado">
+  <p class="resultado-circulo">
+  El perímetro del círculo es: {{ resultado.toFixed(2) }} cm</p>
+</ion-text>
+
+<ion-text color="danger" *ngIf="mensajeError">
+  <p class="resultado-error-circulo">
+    {{ mensajeError }}</p>
+</ion-text>
+
+<div class="acciones-circulo">
+  <ion-button expand="block" (click)="calcularPerimetro()">
+    Calcular perímetro
+  </ion-button>
+
+  <div class="botones-acciones">
+    <ion-button expand="block" color="medium" (click)="limpiarCampos()">
+      Limpiar
+    </ion-button>
+
+    <ion-button expand="block" color="medium" routerLink="/home">
+      Volver
+    </ion-button>
+  </div>
+</div>

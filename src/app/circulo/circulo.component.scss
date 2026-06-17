@@ -1,0 +1,102 @@
+ion-card {
+  margin-top: 20px;
+  padding: 10px;
+}
+
+.card-horizontal {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.texto-contenido {
+  flex: 1;
+  min-width: 260px;
+}
+
+.descripcion-circulo {
+  text-align: justify;
+  line-height: 1.6;
+  margin-bottom: 14px;
+}
+
+.formula-circulo {
+  text-align: center;
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
+
+.imagen-contenedor {
+  background: transparent !important;
+  flex: 0 0 260px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.figura-img {
+  background: transparent !important;
+  width: 220px;
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.resultado-circulo {
+  text-align: center;
+  font-weight: bold;
+  color: blue;
+}
+
+.resultado-error-circulo {
+  text-align: center;
+  font-weight: bold;
+  color: red;
+}
+
+.acciones-circulo {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.botones-acciones {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+
+ion-item {
+  margin-top: 12px;
+}
+
+ion-button {
+  margin-top: 0px;
+}
+
+ion-text p {
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .card-horizontal {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .texto-contenido {
+    min-width: 100%;
+  }
+
+  .imagen-contenedor {
+    flex: none;
+  }
+
+  .figura-img {
+    width: 260px;
+  }
+}

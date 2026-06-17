@@ -1,0 +1,83 @@
+ion-card {
+  margin-top: 20px;
+  padding: 10px;
+}
+
+.card-horizontal {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0px;
+  flex-wrap: wrap;
+}
+
+.texto-contenido {
+  flex: 1;
+  min-width: 260px;
+  gap: 0px;
+}
+
+.descripcion-triangulo {
+  text-align: justify;
+  line-height: 1.6;
+  margin-bottom: 0px;
+}
+
+.imagen-contenedor {
+  background: transparent !important;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 0px;
+}
+
+.figura-img {
+  background: transparent !important;
+  max-width: 60%;
+  height: auto;
+  display: block;
+}
+
+.resultado-triangulo {
+  text-align: center;
+  font-weight: bold;
+  color: blue;
+}
+
+.resultado-error-triangulo {
+  text-align: center;
+  font-weight: bold;
+  color: red;
+}
+
+ion-item {
+  margin-top: 12px;
+}
+
+ion-button {
+  margin-top: 20px;
+}
+
+ion-text p {
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .card-horizontal {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .texto-contenido {
+    min-width: 100%;
+  }
+
+  .imagen-contenedor {
+    flex: none;
+  }
+
+  .figura-img {
+    width: 180px;
+  }
+}

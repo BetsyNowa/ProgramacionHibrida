@@ -1,0 +1,62 @@
+<ion-card>
+  <div class="card-horizontal">
+    <div class="texto-contenido">
+      <ion-card-header>
+        <ion-card-title>Triángulo Escaleno</ion-card-title>
+      </ion-card-header>
+
+      <ion-card-content>
+        <p class="descripcion-triangulo">
+          Un triángulo escaleno tiene sus tres lados de distinta longitud.
+          Su perímetro se calcula sumando lado1 + lado2 + lado3.
+        </p>
+      </ion-card-content>
+    </div>
+
+    <div class="imagen-contenedor">
+      <img src="assets/img/triangulo.png" alt="Figura de un triángulo" class="figura-img" />
+    </div>
+  </div>
+</ion-card>
+
+<ion-item>
+  <ion-label position="stacked">Ingrese lado 1</ion-label>
+  <ion-input type="number" [(ngModel)]="lado1"></ion-input>
+</ion-item>
+
+<ion-item>
+  <ion-label position="stacked">Ingrese lado 2</ion-label>
+  <ion-input type="number" [(ngModel)]="lado2"></ion-input>
+</ion-item>
+
+<ion-item>
+  <ion-label position="stacked">Ingrese lado 3</ion-label>
+  <ion-input type="number" [(ngModel)]="lado3"></ion-input>
+</ion-item>
+
+<ion-text color="primary" *ngIf="mostrarResultado">
+  <p class="resultado-triangulo">
+    El perímetro del triángulo es: {{ resultado }} cm</p>
+</ion-text>
+
+<ion-text color="danger" *ngIf="mensajeError">
+  <p class="resultado-error-triangulo">
+    {{ mensajeError }}</p>
+</ion-text>
+
+<div class="acciones-triangulo">
+  <ion-button expand="block" (click)="calcularPerimetro()">
+    Calcular perímetro
+  </ion-button>
+
+  <div class="botones-acciones">
+    <ion-button expand="block" color="medium" (click)="limpiarCampos()">
+      Limpiar
+    </ion-button>
+
+    <ion-button expand="block" color="medium" routerLink="/home">
+      Volver
+    </ion-button>
+  </div>
+</div>
+
